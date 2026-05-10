@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dar Hair & Beauty | Harrods, London</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&family=Great+Vibes&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       CURSOR (desktop decorative)
+  ════════════════════════════════════════ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" onclick="nav('home')">
+        <span class="logo-script">Dar</span>
+        <span class="logo-serif">HAIR &amp; BEAUTY</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"    class="nl active" onclick="nav('home')">Home</a></li>
+        <li><a href="#menu"    class="nl"        onclick="nav('menu')">Menu</a></li>
+        <li><a href="#about"   class="nl"        onclick="nav('about')">About</a></li>
+        <li><a href="#gallery" class="nl"        onclick="nav('gallery')">Gallery</a></li>
+        <li><a href="#contact" class="nl"        onclick="nav('contact')">Contact</a></li>
+        <li>
+          <a href="https://wa.me/447956508178?text=Hello%20Dar%2C%20I%27d%20like%20to%20book%20an%20appointment."
+             class="nav-book" target="_blank" rel="noopener">
+            Book Now
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       PAGE 1 — HOME
+  ════════════════════════════════════════ -->
+  <section class="page" id="home">
+    <div class="hero-backdrop">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="hero-orb orb-3"></div>
+      <div class="hero-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-location">
+        <i class="fa-solid fa-location-dot"></i>
+        Harrods, 5th Floor · Knightsbridge, London
+      </p>
+      <h1 class="hero-title">
+        <em class="title-script">Dar</em>
+        <span class="title-serif">Hair &amp; Beauty</span>
+        <span class="title-sub">Salon</span>
+      </h1>
+      <p class="hero-tagline">Where elegance meets expertise — curated for you.</p>
+
+      <div class="hero-rating">
+        <span class="stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </span>
+        <span class="rating-text">4.9 · 130+ Reviews · Google</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/447956508178?text=Hello%20Dar%2C%20I%27d%20like%20to%20book%20an%20appointment."
+           class="btn-primary" target="_blank" rel="noopener">
+          <i class="fa-regular fa-calendar-check"></i> Book Appointment
+        </a>
+        <a href="#menu" class="btn-ghost" onclick="smoothTo('menu')">Explore Services</a>
+      </div>
+    </div>
+
+    <div class="hero-aside">
+      <div class="aside-card">
+        <div class="ac-icon"><i class="fa-solid fa-scissors"></i></div>
+        <p>Master Stylists</p>
+      </div>
+      <div class="aside-card featured">
+        <div class="ac-icon"><i class="fa-solid fa-spa"></i></div>
+        <p>Luxury Treatments</p>
+      </div>
+      <div class="aside-card">
+        <div class="ac-icon"><i class="fa-solid fa-star-half-stroke"></i></div>
+        <p>4.9 Rated</p>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PAGE 2 — MENU / SERVICES
+  ════════════════════════════════════════ -->
+  <section class="page alt-bg" id="menu">
+    <div class="section-head">
+      <span class="eyebrow">Our Offerings</span>
+      <h2 class="sh-title">Services &amp; <em>Pricing</em></h2>
+      <p class="sh-sub">Every treatment is a ritual of self-care, delivered with artistry and precision.</p>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" data-tab="hair">Hair</button>
+      <button class="tab-btn" data-tab="colour">Colour</button>
+      <button class="tab-btn" data-tab="beauty">Beauty</button>
+      <button class="tab-btn" data-tab="bridal">Bridal</button>
+    </div>
+
+    <div class="menu-panels">
+      <!-- HAIR -->
+      <div class="menu-panel active" id="tab-hair">
+        <div class="service-list">
+          <div class="svc-item"><div class="svc-info"><h4>Signature Cut & Style</h4><p>Precision cut with blowdry &amp; finish</p></div><span class="svc-price">from £85</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Luxury Blowdry</h4><p>Deep condition &amp; professional styling</p></div><span class="svc-price">from £55</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Keratin Treatment</h4><p>Brazilian smooth &amp; frizz control</p></div><span class="svc-price">from £180</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Hair Extensions</h4><p>Tape, bonds or micro-ring application</p></div><span class="svc-price">from £350</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Olaplex Treatment</h4><p>Bond-building repair &amp; nourishment</p></div><span class="svc-price">from £45</span></div>
+        </div>
+      </div>
+      <!-- COLOUR -->
+      <div class="menu-panel" id="tab-colour">
+        <div class="service-list">
+          <div class="svc-item"><div class="svc-info"><h4>Full Colour</h4><p>Root-to-tip single shade application</p></div><span class="svc-price">from £95</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Balayage &amp; Highlights</h4><p>Freehand sun-kissed tones</p></div><span class="svc-price">from £145</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Toner &amp; Gloss</h4><p>Colour refresh &amp; shine boost</p></div><span class="svc-price">from £50</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Ombré &amp; Sombré</h4><p>Seamless colour melt &amp; fade</p></div><span class="svc-price">from £160</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Grey Blending</h4><p>Camouflage &amp; integration technique</p></div><span class="svc-price">from £110</span></div>
+        </div>
+      </div>
+      <!-- BEAUTY -->
+      <div class="menu-panel" id="tab-beauty">
+        <div class="service-list">
+          <div class="svc-item"><div class="svc-info"><h4>Brow Shaping &amp; Tint</h4><p>Wax, thread or HD definition</p></div><span class="svc-price">from £35</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Lash Lift &amp; Tint</h4><p>Curl, lift &amp; darken lashes</p></div><span class="svc-price">from £55</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Scalp Ritual</h4><p>Detoxifying treatment &amp; massage</p></div><span class="svc-price">from £65</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Facial</h4><p>Bespoke skin analysis &amp; treatment</p></div><span class="svc-price">from £90</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Head Massage</h4><p>Relaxing 30-minute scalp ritual</p></div><span class="svc-price">from £40</span></div>
+        </div>
+      </div>
+      <!-- BRIDAL -->
+      <div class="menu-panel" id="tab-bridal">
+        <div class="service-list">
+          <div class="svc-item"><div class="svc-info"><h4>Bridal Hair &amp; Make-up</h4><p>Full-day bespoke bridal look</p></div><span class="svc-price">from £450</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Trial Appointment</h4><p>Pre-wedding look consultation</p></div><span class="svc-price">from £150</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Bridal Party Package</h4><p>Group styling for 4+ guests</p></div><span class="svc-price">POA</span></div>
+          <div class="svc-item"><div class="svc-info"><h4>Hen Party Blowdry</h4><p>Group booking with prosecco</p></div><span class="svc-price">from £55pp</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-cta">
+      <a href="https://wa.me/447956508178?text=Hello%20Dar%2C%20I%27d%20like%20to%20book%20an%20appointment."
+         class="btn-primary" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> Book via WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PAGE 3 — ABOUT
+  ════════════════════════════════════════ -->
+  <section class="page" id="about">
+    <div class="about-layout">
+      <div class="about-visual">
+        <div class="av-frame">
+          <div class="av-img">
+            <i class="fa-solid fa-scissors av-icon"></i>
+            <span class="av-label">Est. in Harrods</span>
+          </div>
+          <div class="av-tag tag-1"><i class="fa-solid fa-award"></i> 4.9 Rating</div>
+          <div class="av-tag tag-2"><i class="fa-solid fa-users"></i> 130+ Reviews</div>
+        </div>
+        <blockquote class="av-quote">
+          "Beauty is not just a look — it is a feeling we give our clients every single visit."
+        </blockquote>
+      </div>
+
+      <div class="about-text">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="sh-title">The Art of <em>Dar</em></h2>
+        <p class="about-lead">Nestled on the prestigious 5th floor of Harrods, Knightsbridge, Dar Hair &amp; Beauty Salon is London's sanctuary for exquisite hair and beauty.</p>
+        <p class="about-body">Founded with a passion for transformative beauty, Dar brings together master stylists, colour specialists, and beauty therapists under one luxurious roof. Every client receives a bespoke consultation ensuring results that are as unique as they are.</p>
+        <p class="about-body">Our philosophy is simple: exceptional artistry, premium products, and an experience that feels like no other.</p>
+
+        <div class="about-pillars">
+          <div class="pillar"><i class="fa-solid fa-leaf"></i><span>Premium Products Only</span></div>
+          <div class="pillar"><i class="fa-solid fa-user-graduate"></i><span>Certified Master Stylists</span></div>
+          <div class="pillar"><i class="fa-solid fa-clock"></i><span>Flexible Appointments</span></div>
+          <div class="pillar"><i class="fa-solid fa-gem"></i><span>Harrods Exclusive Location</span></div>
+        </div>
+
+        <a href="#contact" class="btn-primary" onclick="smoothTo('contact')">
+          <i class="fa-solid fa-phone"></i> Get In Touch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PAGE 4 — GALLERY
+  ════════════════════════════════════════ -->
+  <section class="page alt-bg" id="gallery">
+    <div class="section-head">
+      <span class="eyebrow">Our Portfolio</span>
+      <h2 class="sh-title">The <em>Gallery</em></h2>
+      <p class="sh-sub">A curated selection of transformations from our master stylists.</p>
+    </div>
+
+    <div class="gallery-filter">
+      <button class="gf-btn active" data-gf="all">All</button>
+      <button class="gf-btn" data-gf="cuts">Cuts</button>
+      <button class="gf-btn" data-gf="colour">Colour</button>
+      <button class="gf-btn" data-gf="bridal">Bridal</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gi tall" data-gcat="cuts">
+        <div class="gi-inner"><i class="fa-solid fa-scissors"></i></div>
+        <div class="gi-hover"><span>Precision Cut</span><em>Cuts</em></div>
+      </div>
+      <div class="gi" data-gcat="colour">
+        <div class="gi-inner c2"><i class="fa-solid fa-palette"></i></div>
+        <div class="gi-hover"><span>Balayage Glow</span><em>Colour</em></div>
+      </div>
+      <div class="gi" data-gcat="bridal">
+        <div class="gi-inner c3"><i class="fa-solid fa-crown"></i></div>
+        <div class="gi-hover"><span>Bridal Updo</span><em>Bridal</em></div>
+      </div>
+      <div class="gi wide" data-gcat="colour">
+        <div class="gi-inner c4"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <div class="gi-hover"><span>Ombré Melt</span><em>Colour</em></div>
+      </div>
+      <div class="gi" data-gcat="cuts">
+        <div class="gi-inner c5"><i class="fa-solid fa-star"></i></div>
+        <div class="gi-hover"><span>Blowdry Glam</span><em>Cuts</em></div>
+      </div>
+      <div class="gi tall" data-gcat="bridal">
+        <div class="gi-inner c6"><i class="fa-solid fa-heart"></i></div>
+        <div class="gi-hover"><span>Bridal Waves</span><em>Bridal</em></div>
+      </div>
+    </div>
+
+    <p class="gallery-note">
+      <i class="fa-brands fa-google"></i>
+      See all 463+ photos on <a href="https://maps.google.com/?q=Harrods+Hair+and+Beauty+Salon+5th+floor+London" target="_blank">Google Maps</a>
+    </p>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PAGE 5 — CONTACT
+  ════════════════════════════════════════ -->
+  <section class="page" id="contact">
+    <div class="section-head">
+      <span class="eyebrow">Visit Us</span>
+      <h2 class="sh-title">Find &amp; <em>Contact</em> Us</h2>
+      <p class="sh-sub">Step into a world of luxury at the heart of Knightsbridge.</p>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Contact info -->
+      <div class="contact-info">
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <h4>Location</h4>
+            <p>Harrods, 5th Floor<br/>87–135 Brompton Road<br/>Knightsbridge, London SW1X 7XL</p>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/447956508178" target="_blank">+44 7956 508178</a>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <h4>Hours</h4>
+            <p>Mon–Sat: 10:00 – 19:00<br/>Sunday: 11:30 – 18:00</p>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon"><i class="fa-solid fa-star"></i></div>
+          <div>
+            <h4>Reviews</h4>
+            <p>4.9 ★ on Google · 130+ reviews</p>
+          </div>
+        </div>
+
+        <a href="https://wa.me/447956508178?text=Hello%20Dar%2C%20I%27d%20like%20to%20book%20an%20appointment."
+           class="btn-primary full-w" target="_blank" rel="noopener">
+          <i class="fa-regular fa-calendar-check"></i> Book an Appointment
+        </a>
+      </div>
+
+      <!-- Map -->
+      <div class="contact-map">
+        <div class="map-wrap">
+          <iframe
+            title="Harrods Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.9724!2d-0.16338!3d51.49935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48760567da220a01%3A0xd71c94cce33b0c62!2sHarrods!5e0!3m2!1sen!2suk!4v1700000000000"
+            width="100%" height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <a href="https://maps.google.com/?q=Harrods,+Knightsbridge,+London"
+           class="map-cta" target="_blank" rel="noopener">
+          <i class="fa-solid fa-diamond-turn-right"></i> Get Directions
+        </a>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="form-wrap">
+      <h3 class="form-title">Send Us a <em>Message</em></h3>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+44 XXXX XXXXXX" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@email.com" required />
+        </div>
+        <div class="form-group">
+          <label>Service</label>
+          <select>
+            <option value="">Select a service</option>
+            <option>Signature Cut & Style</option>
+            <option>Balayage & Highlights</option>
+            <option>Keratin Treatment</option>
+            <option>Bridal Package</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="4" placeholder="Tell us about your ideal appointment…"></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-w">
+          Send Message <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <div class="form-success" id="formSuccess">
+          <i class="fa-solid fa-circle-check"></i> Thank you! We'll be in touch very soon.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-script">Dar</span>
+        <span class="logo-serif">HAIR &amp; BEAUTY</span>
+        <p>Harrods, 5th Floor · Knightsbridge, London</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#home"    onclick="smoothTo('home')">Home</a>
+        <a href="#menu"    onclick="smoothTo('menu')">Menu</a>
+        <a href="#about"   onclick="smoothTo('about')">About</a>
+        <a href="#gallery" onclick="smoothTo('gallery')">Gallery</a>
+        <a href="#contact" onclick="smoothTo('contact')">Contact</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://wa.me/447956508178" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Dar Hair &amp; Beauty. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ════════════════════════════════════════
+       WHATSAPP FLOATING BUTTON
+       ↓ INSERT THIS BLOCK JUST BEFORE </body>
+  ════════════════════════════════════════ -->
+  <!--
+  ┌─────────────────────────────────────────────┐
+  │  WHATSAPP FLOATING BUTTON                   │
+  │  Number: +44 7956 508178                    │
+  │  Place: just before </body>                 │
+  └─────────────────────────────────────────────┘
+  -->
+  <a
+    href="https://wa.me/447956508178?text=Hello%20Dar%20Hair%20%26%20Beauty%2C%20I%27d%20love%20to%20book%20an%20appointment."
+    class="wa-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp wa-icon"></i>
+    <span class="wa-label">Book Now</span>
+    <span class="wa-ripple"></span>
+  </a>
+  <!-- ─────────────────── END WHATSAPP BUTTON ─────────────────── -->
+
+  <script src="script.js"></script>
+</body>
+</html>
